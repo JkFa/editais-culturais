@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-02T05:23:02.670307+00:00",
- "data": "2026-12-02",
- "nota": 3.75,
+ "gerado_em": "2026-12-03T09:48:30.136302+00:00",
+ "data": "2026-12-03",
+ "nota": 3.72,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.1667,
-   "pontos": 0.333,
-   "atual": 4.5,
+   "fracao": 0.2037,
+   "pontos": 0.407,
+   "atual": 5.5,
    "total": 27,
-   "texto": "4.5 de 27 UFs"
+   "texto": "5.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -37,8 +37,8 @@
    "total": 319,
    "pct": 0.3323,
    "via_cultbr": 121,
-   "via_diarios": 55,
-   "texto": "106 de 319 municípios (33.2%); 121 só pelo CultBR e 55 só pelo diário oficial, a meio ponto"
+   "via_diarios": 56,
+   "texto": "106 de 319 municípios (33.2%); 121 só pelo CultBR e 56 só pelo diário oficial, a meio ponto"
   },
   {
    "id": "recall",
@@ -49,33 +49,33 @@
    "pontos": 0.0,
    "medido": false,
    "recall": null,
-   "amostra": 19,
-   "data": "2026-11-09",
-   "texto": "não medido: a amostra tem 19 editais abertos (mínimo 30); conta zero até lá"
+   "amostra": 15,
+   "data": "2026-12-02",
+   "texto": "não medido: a amostra tem 15 editais abertos (mínimo 30); conta zero até lá"
   },
   {
    "id": "valor",
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.3917,
-   "pontos": 0.392,
-   "atual": 17,
-   "total": 62,
-   "pct": 0.2742,
-   "texto": "17 de 62 (27%)"
+   "fracao": 0.3008,
+   "pontos": 0.301,
+   "atual": 12,
+   "total": 57,
+   "pct": 0.2105,
+   "texto": "12 de 57 (21%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.8024,
-   "pontos": 0.401,
-   "prazo": 62,
-   "proponentes": 30,
-   "total": 62,
-   "texto": "prazo 62/62 (100%); proponentes 30/62 (48%)"
+   "fracao": 0.7741,
+   "pontos": 0.387,
+   "prazo": 57,
+   "proponentes": 25,
+   "total": 57,
+   "texto": "prazo 57/57 (100%); proponentes 25/57 (44%)"
   },
   {
    "id": "frescor",
@@ -144,7 +144,7 @@
    "uf": "BA",
    "nome": "Bahia",
    "capital": "Salvador",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -299,11 +299,10 @@
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "capital": "Rio de Janeiro",
-   "abertos": 6,
+   "abertos": 0,
    "fonte_estadual": 0.5,
    "capital_coberta": 0.5,
    "fontes": [
-    "vigia-riofilme-chamadas",
     "vigia-rj-incentivo-cultura"
    ]
   },
@@ -311,7 +310,7 @@
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "capital": "Natal",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 1.0,
    "fontes": [
@@ -361,7 +360,7 @@
    "uf": "SP",
    "nome": "São Paulo",
    "capital": "São Paulo",
-   "abertos": 9,
+   "abertos": 8,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -376,10 +375,11 @@
    "nome": "Sergipe",
    "capital": "Aracaju",
    "abertos": 7,
-   "fonte_estadual": 0.0,
+   "fonte_estadual": 1.0,
    "capital_coberta": 1.0,
    "fontes": [
-    "mapas:aracaju"
+    "mapas:aracaju",
+    "mapas:se"
    ]
   },
   {
@@ -392,7 +392,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 62,
+ "editais_abertos": 57,
  "editais_sem_uf": 10,
  "historico": [
   {
@@ -446,6 +446,10 @@
   {
    "data": "2026-12-02",
    "nota": 3.75
+  },
+  {
+   "data": "2026-12-03",
+   "nota": 3.72
   }
  ],
  "dias_seguidos_9": 0
