@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-04T16:38:35.597397+00:00",
- "data": "2026-12-04",
- "nota": 3.71,
+ "gerado_em": "2026-12-05T16:47:59.951293+00:00",
+ "data": "2026-12-05",
+ "nota": 3.73,
  "metricas": [
   {
    "id": "ufs",
@@ -58,24 +58,24 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.2906,
-   "pontos": 0.291,
-   "atual": 12,
-   "total": 59,
-   "pct": 0.2034,
-   "texto": "12 de 59 (20%)"
+   "fracao": 0.3143,
+   "pontos": 0.314,
+   "atual": 11,
+   "total": 50,
+   "pct": 0.22,
+   "texto": "11 de 50 (22%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7648,
-   "pontos": 0.382,
-   "prazo": 59,
-   "proponentes": 25,
-   "total": 59,
-   "texto": "prazo 59/59 (100%); proponentes 25/59 (42%)"
+   "fracao": 0.7625,
+   "pontos": 0.381,
+   "prazo": 50,
+   "proponentes": 21,
+   "total": 50,
+   "texto": "prazo 50/50 (100%); proponentes 21/50 (42%)"
   },
   {
    "id": "frescor",
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 19,
+   "abertos": 13,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -205,7 +205,7 @@
    "uf": "MA",
    "nome": "Maranhão",
    "capital": "São Luís",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -232,7 +232,7 @@
    "uf": "MG",
    "nome": "Minas Gerais",
    "capital": "Belo Horizonte",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -245,7 +245,7 @@
    "uf": "PA",
    "nome": "Pará",
    "capital": "Belém",
-   "abertos": 5,
+   "abertos": 4,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -269,7 +269,7 @@
    "uf": "PR",
    "nome": "Paraná",
    "capital": "Curitiba",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -361,7 +361,7 @@
    "uf": "SP",
    "nome": "São Paulo",
    "capital": "São Paulo",
-   "abertos": 7,
+   "abertos": 6,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -393,7 +393,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 59,
+ "editais_abertos": 50,
  "editais_sem_uf": 10,
  "historico": [
   {
@@ -455,6 +455,10 @@
   {
    "data": "2026-12-04",
    "nota": 3.71
+  },
+  {
+   "data": "2026-12-05",
+   "nota": 3.73
   }
  ],
  "dias_seguidos_9": 0
