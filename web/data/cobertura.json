@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-05T16:47:59.951293+00:00",
- "data": "2026-12-05",
- "nota": 3.73,
+ "gerado_em": "2026-12-06T16:48:12.137206+00:00",
+ "data": "2026-12-06",
+ "nota": 3.75,
  "metricas": [
   {
    "id": "ufs",
@@ -58,24 +58,24 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.3143,
-   "pontos": 0.314,
+   "fracao": 0.3207,
+   "pontos": 0.321,
    "atual": 11,
-   "total": 50,
-   "pct": 0.22,
-   "texto": "11 de 50 (22%)"
+   "total": 49,
+   "pct": 0.2245,
+   "texto": "11 de 49 (22%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7625,
-   "pontos": 0.381,
-   "prazo": 50,
+   "fracao": 0.7679,
+   "pontos": 0.384,
+   "prazo": 49,
    "proponentes": 21,
-   "total": 50,
-   "texto": "prazo 50/50 (100%); proponentes 21/50 (42%)"
+   "total": 49,
+   "texto": "prazo 49/49 (100%); proponentes 21/49 (43%)"
   },
   {
    "id": "frescor",
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 13,
+   "abertos": 12,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -393,7 +393,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 50,
+ "editais_abertos": 49,
  "editais_sem_uf": 10,
  "historico": [
   {
@@ -459,6 +459,10 @@
   {
    "data": "2026-12-05",
    "nota": 3.73
+  },
+  {
+   "data": "2026-12-06",
+   "nota": 3.75
   }
  ],
  "dias_seguidos_9": 0
