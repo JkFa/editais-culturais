@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-07T21:23:08.806318+00:00",
- "data": "2026-12-07",
- "nota": 3.53,
+ "gerado_em": "2026-12-08T20:00:04.442160+00:00",
+ "data": "2026-12-08",
+ "nota": 3.64,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.1296,
-   "pontos": 0.259,
-   "atual": 3.5,
+   "fracao": 0.1667,
+   "pontos": 0.333,
+   "atual": 4.5,
    "total": 27,
-   "texto": "3.5 de 27 UFs"
+   "texto": "4.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -31,14 +31,14 @@
    "nome": "Municípios com mais de 100 mil habitantes monitorados",
    "peso": 1.5,
    "meta": "80% ou mais",
-   "fracao": 0.4075,
-   "pontos": 0.611,
-   "atual": 104.0,
+   "fracao": 0.4114,
+   "pontos": 0.617,
+   "atual": 105.0,
    "total": 319,
-   "pct": 0.326,
+   "pct": 0.3292,
    "via_cultbr": 121,
    "via_diarios": 55,
-   "texto": "104 de 319 municípios (32.6%); 121 só pelo CultBR e 55 só pelo diário oficial, a meio ponto"
+   "texto": "105 de 319 municípios (32.9%); 121 só pelo CultBR e 55 só pelo diário oficial, a meio ponto"
   },
   {
    "id": "recall",
@@ -58,35 +58,35 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.3143,
-   "pontos": 0.314,
+   "fracao": 0.3081,
+   "pontos": 0.308,
    "atual": 11,
-   "total": 50,
-   "pct": 0.22,
-   "texto": "11 de 50 (22%)"
+   "total": 51,
+   "pct": 0.2157,
+   "texto": "11 de 51 (22%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7625,
-   "pontos": 0.381,
-   "prazo": 50,
-   "proponentes": 21,
-   "total": 50,
-   "texto": "prazo 50/50 (100%); proponentes 21/50 (42%)"
+   "fracao": 0.7819,
+   "pontos": 0.391,
+   "prazo": 51,
+   "proponentes": 23,
+   "total": 51,
+   "texto": "prazo 51/51 (100%); proponentes 23/51 (45%)"
   },
   {
    "id": "frescor",
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.8921,
-   "pontos": 0.446,
-   "atual": 50,
+   "fracao": 0.9456,
+   "pontos": 0.473,
+   "atual": 53,
    "total": 59,
-   "texto": "50 de 59 fontes ativas"
+   "texto": "53 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 13,
+   "abertos": 12,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -245,9 +245,13 @@
    "nome": "Pará",
    "capital": "Belém",
    "abertos": 4,
-   "fonte_estadual": 0.0,
+   "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
-   "fontes": []
+   "fontes": [
+    "mapas:pa",
+    "mapas:parauapebas",
+    "mapas:redencao-pa"
+   ]
   },
   {
    "uf": "PB",
@@ -306,7 +310,7 @@
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "capital": "Natal",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 0.0,
    "capital_coberta": 1.0,
    "fontes": [
@@ -356,7 +360,7 @@
    "uf": "SP",
    "nome": "São Paulo",
    "capital": "São Paulo",
-   "abertos": 6,
+   "abertos": 7,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -387,7 +391,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 50,
+ "editais_abertos": 51,
  "editais_sem_uf": 10,
  "historico": [
   {
@@ -461,6 +465,10 @@
   {
    "data": "2026-12-07",
    "nota": 3.53
+  },
+  {
+   "data": "2026-12-08",
+   "nota": 3.64
   }
  ],
  "dias_seguidos_9": 0
