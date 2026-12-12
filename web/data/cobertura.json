@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-11T01:03:36.200292+00:00",
- "data": "2026-12-11",
- "nota": 3.67,
+ "gerado_em": "2026-12-12T01:08:50.633787+00:00",
+ "data": "2026-12-12",
+ "nota": 3.71,
  "metricas": [
   {
    "id": "ufs",
@@ -58,24 +58,24 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.3316,
-   "pontos": 0.332,
-   "atual": 13,
-   "total": 56,
-   "pct": 0.2321,
-   "texto": "13 de 56 (23%)"
+   "fracao": 0.3747,
+   "pontos": 0.375,
+   "atual": 16,
+   "total": 61,
+   "pct": 0.2623,
+   "texto": "16 de 61 (26%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.779,
-   "pontos": 0.39,
-   "prazo": 56,
-   "proponentes": 25,
-   "total": 56,
-   "texto": "prazo 56/56 (100%); proponentes 25/56 (45%)"
+   "fracao": 0.7869,
+   "pontos": 0.393,
+   "prazo": 61,
+   "proponentes": 28,
+   "total": 61,
+   "texto": "prazo 61/61 (100%); proponentes 28/61 (46%)"
   },
   {
    "id": "frescor",
@@ -144,7 +144,7 @@
    "uf": "BA",
    "nome": "Bahia",
    "capital": "Salvador",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 17,
+   "abertos": 19,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -245,7 +245,7 @@
    "uf": "PA",
    "nome": "Pará",
    "capital": "Belém",
-   "abertos": 4,
+   "abertos": 3,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -299,7 +299,7 @@
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "capital": "Rio de Janeiro",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.5,
    "capital_coberta": 0.5,
    "fontes": [
@@ -311,7 +311,7 @@
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "capital": "Natal",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 0.0,
    "capital_coberta": 1.0,
    "fontes": [
@@ -322,7 +322,7 @@
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "capital": "Porto Alegre",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -391,7 +391,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 56,
+ "editais_abertos": 61,
  "editais_sem_uf": 10,
  "historico": [
   {
@@ -473,6 +473,10 @@
   {
    "data": "2026-12-11",
    "nota": 3.67
+  },
+  {
+   "data": "2026-12-12",
+   "nota": 3.71
   }
  ],
  "dias_seguidos_9": 0
