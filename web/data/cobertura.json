@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-12T01:08:50.633787+00:00",
- "data": "2026-12-12",
- "nota": 3.71,
+ "gerado_em": "2026-12-17T14:51:10.387371+00:00",
+ "data": "2026-12-17",
+ "nota": 3.83,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.1667,
-   "pontos": 0.333,
-   "atual": 4.5,
+   "fracao": 0.2037,
+   "pontos": 0.407,
+   "atual": 5.5,
    "total": 27,
-   "texto": "4.5 de 27 UFs"
+   "texto": "5.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -58,35 +58,35 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.3747,
-   "pontos": 0.375,
+   "fracao": 0.4233,
+   "pontos": 0.423,
    "atual": 16,
-   "total": 61,
-   "pct": 0.2623,
-   "texto": "16 de 61 (26%)"
+   "total": 54,
+   "pct": 0.2963,
+   "texto": "16 de 54 (30%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7869,
-   "pontos": 0.393,
-   "prazo": 61,
-   "proponentes": 28,
-   "total": 61,
-   "texto": "prazo 61/61 (100%); proponentes 28/61 (46%)"
+   "fracao": 0.7662,
+   "pontos": 0.383,
+   "prazo": 54,
+   "proponentes": 23,
+   "total": 54,
+   "texto": "prazo 54/54 (100%); proponentes 23/54 (43%)"
   },
   {
    "id": "frescor",
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.9456,
-   "pontos": 0.473,
-   "atual": 53,
+   "fracao": 0.9634,
+   "pontos": 0.482,
+   "atual": 54,
    "total": 59,
-   "texto": "53 de 59 fontes ativas"
+   "texto": "54 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 19,
+   "abertos": 14,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -185,7 +185,7 @@
    "uf": "ES",
    "nome": "Espírito Santo",
    "capital": "Vitória",
-   "abertos": 0,
+   "abertos": 4,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -196,7 +196,7 @@
    "uf": "GO",
    "nome": "Goiás",
    "capital": "Goiânia",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -232,7 +232,7 @@
    "uf": "MG",
    "nome": "Minas Gerais",
    "capital": "Belo Horizonte",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -278,11 +278,12 @@
    "uf": "PE",
    "nome": "Pernambuco",
    "capital": "Recife",
-   "abertos": 4,
-   "fonte_estadual": 0.0,
+   "abertos": 1,
+   "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
     "mapas:paulista-pe",
+    "mapas:pe",
     "mapas:petrolina-pe"
    ]
   },
@@ -311,7 +312,7 @@
    "uf": "RN",
    "nome": "Rio Grande do Norte",
    "capital": "Natal",
-   "abertos": 2,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 1.0,
    "fontes": [
@@ -352,7 +353,7 @@
    "uf": "SC",
    "nome": "Santa Catarina",
    "capital": "Florianópolis",
-   "abertos": 2,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -361,7 +362,7 @@
    "uf": "SP",
    "nome": "São Paulo",
    "capital": "São Paulo",
-   "abertos": 9,
+   "abertos": 6,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -391,8 +392,8 @@
    "fontes": []
   }
  ],
- "editais_abertos": 61,
- "editais_sem_uf": 10,
+ "editais_abertos": 54,
+ "editais_sem_uf": 11,
  "historico": [
   {
    "data": "2026-11-08",
@@ -477,6 +478,10 @@
   {
    "data": "2026-12-12",
    "nota": 3.71
+  },
+  {
+   "data": "2026-12-17",
+   "nota": 3.83
   }
  ],
  "dias_seguidos_9": 0
