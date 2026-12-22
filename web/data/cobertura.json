@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-17T14:51:10.387371+00:00",
- "data": "2026-12-17",
- "nota": 3.83,
+ "gerado_em": "2026-12-22T15:32:38.604321+00:00",
+ "data": "2026-12-22",
+ "nota": 3.97,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.2037,
-   "pontos": 0.407,
-   "atual": 5.5,
+   "fracao": 0.2407,
+   "pontos": 0.481,
+   "atual": 6.5,
    "total": 27,
-   "texto": "5.5 de 27 UFs"
+   "texto": "6.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -58,35 +58,35 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.4233,
-   "pontos": 0.423,
-   "atual": 16,
-   "total": 54,
-   "pct": 0.2963,
-   "texto": "16 de 54 (30%)"
+   "fracao": 0.467,
+   "pontos": 0.467,
+   "atual": 17,
+   "total": 52,
+   "pct": 0.3269,
+   "texto": "17 de 52 (33%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7662,
-   "pontos": 0.383,
-   "prazo": 54,
+   "fracao": 0.7764,
+   "pontos": 0.388,
+   "prazo": 52,
    "proponentes": 23,
-   "total": 54,
-   "texto": "prazo 54/54 (100%); proponentes 23/54 (43%)"
+   "total": 52,
+   "texto": "prazo 52/52 (100%); proponentes 23/52 (44%)"
   },
   {
    "id": "frescor",
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.9634,
-   "pontos": 0.482,
-   "atual": 54,
+   "fracao": 0.9813,
+   "pontos": 0.491,
+   "atual": 55,
    "total": 59,
-   "texto": "54 de 59 fontes ativas"
+   "texto": "55 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -144,7 +144,7 @@
    "uf": "BA",
    "nome": "Bahia",
    "capital": "Salvador",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -153,7 +153,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 14,
+   "abertos": 11,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -196,7 +196,7 @@
    "uf": "GO",
    "nome": "Goiás",
    "capital": "Goiânia",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -258,7 +258,7 @@
    "uf": "PB",
    "nome": "Paraíba",
    "capital": "João Pessoa",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -269,7 +269,7 @@
    "uf": "PR",
    "nome": "Paraná",
    "capital": "Curitiba",
-   "abertos": 0,
+   "abertos": 1,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -278,7 +278,7 @@
    "uf": "PE",
    "nome": "Pernambuco",
    "capital": "Recife",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -300,7 +300,7 @@
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "capital": "Rio de Janeiro",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 0.5,
    "capital_coberta": 0.5,
    "fontes": [
@@ -353,7 +353,7 @@
    "uf": "SC",
    "nome": "Santa Catarina",
    "capital": "Florianópolis",
-   "abertos": 1,
+   "abertos": 2,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": []
@@ -375,11 +375,12 @@
    "uf": "SE",
    "nome": "Sergipe",
    "capital": "Aracaju",
-   "abertos": 8,
-   "fonte_estadual": 0.0,
+   "abertos": 7,
+   "fonte_estadual": 1.0,
    "capital_coberta": 1.0,
    "fontes": [
-    "mapas:aracaju"
+    "mapas:aracaju",
+    "mapas:se"
    ]
   },
   {
@@ -392,8 +393,8 @@
    "fontes": []
   }
  ],
- "editais_abertos": 54,
- "editais_sem_uf": 11,
+ "editais_abertos": 52,
+ "editais_sem_uf": 10,
  "historico": [
   {
    "data": "2026-11-08",
@@ -482,6 +483,10 @@
   {
    "data": "2026-12-17",
    "nota": 3.83
+  },
+  {
+   "data": "2026-12-22",
+   "nota": 3.97
   }
  ],
  "dias_seguidos_9": 0

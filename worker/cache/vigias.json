@@ -2,32 +2,41 @@
  "querido-diario": {
   "gazetas": {
    "https://data.queridodiario.ok.org.br/1400100/2026-12-09/2c0b02b8ec54e71c0d750d247e1baede1ef5e5ac.txt": "2026-12-09",
-   "https://data.queridodiario.ok.org.br/2700409/2026-12-07/3f252cc8a5ad79569a5e9688b9fb0b24.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/2700102/2026-12-21/2a665f768474be375fc35960b8070358.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2700409/2026-12-11/4209b0df210844b0ead030a253df8255.txt": "2026-12-11",
-   "https://data.queridodiario.ok.org.br/2701100/2026-12-07/6df77af548d097e5a5b2ac800b14ac32.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/2701100/2026-12-10/f94ce00757ebe6199e2bd8c56b2b5298.txt": "2026-12-10",
+   "https://data.queridodiario.ok.org.br/2701100/2026-12-22/9d175ac86c11b60ecdb643dcb749cefc.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2701308/2026-12-10/ee222447e1bca2349a0d6987ad3c535b.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2701308/2026-12-18/d6eb2181c2e7668de6d775529a4d841f.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/2702009/2026-12-22/0863f9f51c30179b3791f6e90931751c.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2702405/2026-12-09/b943a75626b6e5dc765e34fb63b551a3.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/2702405/2026-12-10/3ee7dc53a097263aabaebc243ae4b1f4.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2702405/2026-12-18/dd30a21aa01090c991031e7bed59c221.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/2702405/2026-12-21/b2fdfa5ab90137044d74fa3d9f041b8c.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2702405/2026-12-22/9bb129ab6bd031757cf0acc119806e29.txt": "2026-12-22",
+   "https://data.queridodiario.ok.org.br/2702504/2026-12-21/de8d70c859538e2bdfbb6aaf4311b6e4.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2702603/2026-12-18/e2dd7c947e64281e9749ba2c11c74e36.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/2702801/2026-12-21/6c0ba2b436b006a17b81e95b49576a0f.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2702900/2026-12-10/76aeded9eb566640161b92ee03bb41a7.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2703304/2026-12-11/fc98bb812f07b95a04946c14c56063ee.txt": "2026-12-11",
+   "https://data.queridodiario.ok.org.br/2703809/2026-12-22/0f4914029513ce7f1317bafa094dab73.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2704203/2026-12-10/8b85ba4de976d1881d9e26b45fc3b591.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2704203/2026-12-17/ef37e3531d7f6afab215d77c2ad83625.txt": "2026-12-17",
    "https://data.queridodiario.ok.org.br/2704302/2026-12-09/ee1691a50c2c33f867736f84ca7d4425e76912c8.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/2704302/2026-12-10/71f3c694531553472acae9fa5723fcd62c0dee90.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2704302/2026-12-17/1b78e7befdfef723c8f7a9aa53990768815fbb55.txt": "2026-12-17",
+   "https://data.queridodiario.ok.org.br/2704302/2026-12-22/f0e801e0e17daecb22c13876a6390ff6a791b202.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2705606/2026-12-10/62991a4137e9a239067c0036ace9b2bf.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2706000/2026-12-10/32ed752163254b6c86bb705aba61d9c7.txt": "2026-12-10",
+   "https://data.queridodiario.ok.org.br/2706109/2026-12-22/98203e7f9c558609cc9f93a007bafe66.txt": "2026-12-22",
+   "https://data.queridodiario.ok.org.br/2706208/2026-12-21/d915baea0280780544ee6e809925a587.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2707404/2026-12-10/d6bd7c28372395d8893bf366ac55419a.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2707701/2026-12-10/44a1423aa183865db373dd5778a44f71.txt": "2026-12-10",
-   "https://data.queridodiario.ok.org.br/2708402/2026-12-07/11faf4b1a02ee50824f1abf86fb42245.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/2707701/2026-12-21/cb0c08a6d0558693056f0858b0afb4a6.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2707909/2026-12-21/19dd45a89f1576158414bdca9c025725.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2708402/2026-12-22/b2c0125117fa6dbda0dd5876d2d82d75.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2708808/2026-12-11/abe5fd267ca76c130184ffb9787e1e2d.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/2708808/2026-12-17/c9dbaa658a67862b10e419f1b79cc8d0.txt": "2026-12-17",
-   "https://data.queridodiario.ok.org.br/2709004/2026-12-07/39046b02e133c88f0e8d9aea5e477d35.txt": "2026-12-07",
-   "https://data.queridodiario.ok.org.br/2709152/2026-12-07/eeb83d0b08659b9b6507593d4b206d0e.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/2709400/2026-12-11/8106b0e7e55edadfb8507129a0fb4b3a.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/2801306/2026-12-10/9e07c50f3c027bb0402ee5fefd0fe36b34c02be7.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2801306/2026-12-16/b517776fc526d7ffd7f6beb4492ca3c88a48f683.txt": "2026-12-16",
@@ -47,11 +56,14 @@
    "https://data.queridodiario.ok.org.br/2900702/2026-12-18/3e228e1057c20622a6e4c32d302a56bf75424041.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/2901403/2026-12-10/26185eb8326e13fc39c4f5506acc5773a3664c33.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2901601/2026-12-11/0b092fdaa0de6c8e7cc42445a8f8d0255e8b276a.txt": "2026-12-11",
+   "https://data.queridodiario.ok.org.br/2901957/2026-12-21/7e454cac53b33601fb7bc6fcf39a087009702b70.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2902203/2026-12-10/d2b53bd3a71f505f5d3a4bd1e629246724df6f9d.txt": "2026-12-10",
+   "https://data.queridodiario.ok.org.br/2904506/2026-12-21/53817a752468f874a149573b85675d5f4b52b878.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2904506/2026-12-21/ddb1f91a31eef170ce7306ec23e3119cea60523e.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2905206/2026-12-21/9ec8f3da2b4083eadc01b4f4df29519bb8a36542.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2906006/2026-12-08/ab6c61d4a4a434394b16878c2cf7b0713e8332ae.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/2906006/2026-12-08/cc3bde23ca6eaa566bb0912d8bf57b98b26373b6.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/2906824/2026-12-08/6ab61dfe57ae623c83a06f229401afad95cf6145.txt": "2026-12-08",
-   "https://data.queridodiario.ok.org.br/2907905/2026-12-07/24070571dfb4435c5d540789b7c95edefa58c762.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/2909406/2026-12-08/03b2945f4faf74029cf75df6057316a2e3be4ef2.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/2909703/2026-12-10/a449a6979b8863fc803e30ec56afab9d5624dfde.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2910602/2026-12-18/b7de572f58630f245ba56836ef0739e6f82ea1be.txt": "2026-12-18",
@@ -59,21 +71,22 @@
    "https://data.queridodiario.ok.org.br/2910800/2026-12-10/0754cee7fc5135359a12ce53bede0c6e2b2f181c.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2910800/2026-12-11/5f1bd9610f4c07619c0f9024f54cfa82a157aba3.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/2910800/2026-12-18/3425e6f9481cdb877321cad43636f170d086f8d2.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/2910800/2026-12-22/be6d1a92f83e0c8f4a6ab5936a870e761df49e5e.txt": "2026-12-22",
    "https://data.queridodiario.ok.org.br/2911105/2026-12-09/dcf67751f4acd38a5b83637a14235fdef8544c50.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/2913705/2026-12-11/3182129438ba19f305d878d11ab19a7195325c68.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/2913705/2026-12-15/c7e0593024713916268ca079aaa521f5dd14b783.txt": "2026-12-15",
    "https://data.queridodiario.ok.org.br/2916401/2026-12-09/e6e440be19b47b345be0be34a514c2b92ea264be.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/2920601/2026-12-15/72aa813fa0a039399695a57b452de17fad56f34a.txt": "2026-12-15",
+   "https://data.queridodiario.ok.org.br/2920601/2026-12-21/78d6946a814324d87af77aa8efe10cb1fd0e8a09.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/2920908/2026-12-21/8a8ea3d79b410258f18c41f0e43eb7e761535e66.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/2921708/2026-12-08/891a1eb86b9d9acd1811ec9ca79c54cf2b913c36.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/2922003/2026-12-10/cfa3b6bd5bc559745f040eb29830f730eec336e4.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2928406/2026-12-11/bc9ba8856fe24b1352473f74b87badcdd946c2cd.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/2929701/2026-12-09/39c22956c73c3c3ffcd3df33daa2a72509ae0bdf.txt": "2026-12-09",
-   "https://data.queridodiario.ok.org.br/2930105/2026-12-07/fc2cbbcb78b743c872c02a5636c5914805c52d1f.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/2931301/2026-12-10/56b1ec050333ae98d21c6481756ea0034d415a7e.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/2931301/2026-12-10/e0b8279ba6c68a73e06eb2649a790ef187baaeb1.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3111200/2026-12-10/6be364cc093e51ab6b5f667e8d6e56688742b187.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3113909/2026-12-08/1ff79d7af61d60fb032e7b6459dd1e80c4765e75.txt": "2026-12-08",
-   "https://data.queridodiario.ok.org.br/3118601/2026-12-07/6d68b98c76353796e582463f6252251d2131116b.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3118601/2026-12-08/10b8eb7d6b6dec2b909c0be5511e7380809f8e9a.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/3118601/2026-12-09/92033d9abb0fc8e7003f87ad9b39e342fc56582b.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3133808/2026-12-11/f068ae0934d7abd6eb6abf01aeec2a73fbbf28a2.txt": "2026-12-11",
@@ -100,6 +113,7 @@
    "https://data.queridodiario.ok.org.br/3302403/2026-12-18/a180c0b570072a5e727116e6ba7ed478af1c4f66.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3303302/2026-12-09/4d083880270438094623ea3eefef507c139d7cce.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3303302/2026-12-16/6b2f73b731cd92be5c7e7f928c953b90903ccb18.txt": "2026-12-16",
+   "https://data.queridodiario.ok.org.br/3303302/2026-12-19/93990b9d5c77f30a1b67cc45fd47beef862a11c3.txt": "2026-12-19",
    "https://data.queridodiario.ok.org.br/3303500/2026-12-09/74306b35f15f8d50eb058e2e35296cc5d6c3aa2e.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3305158/2026-12-08/5ec920e37f587d1ac95959a20a216b941ddd7e0d.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/3305158/2026-12-16/3c81333f0b3a60bffe5ef2003ce232ff45935b44.txt": "2026-12-16",
@@ -109,9 +123,9 @@
    "https://data.queridodiario.ok.org.br/3500204/2026-12-09/baf12a356c3a86286a67d4444421df36d85a3fbb.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3500600/2026-12-11/34da4e135d2e4e507d9dde82e15e7665d565625f.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/3502101/2026-12-16/5f23291838e5d279775486842a2f57741b99d8cf.txt": "2026-12-16",
-   "https://data.queridodiario.ok.org.br/3502507/2026-12-07/51f7cb2fc3a6723e3067a52787ec08a1562faa3c.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3502507/2026-12-16/825a908d9c895a131503314369b93b9162dfa4cd.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/3502507/2026-12-16/c69e21467a462e7ccb5da0c1b7ddcb847feb120d.txt": "2026-12-16",
+   "https://data.queridodiario.ok.org.br/3502507/2026-12-21/92be92fdf1f2ce5f02bcaf2a0f6c9c782f4470b9.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3502754/2026-12-16/9c2f081c4cd3ac9d46b048fafec47cd64088563e.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/3502754/2026-12-18/a0dcaf9220bcecb8a1bd28ec8511168d098368d7.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3502804/2026-12-19/62191afa20c7a30420e7bb2d525f5250c7e83404.txt": "2026-12-19",
@@ -119,75 +133,77 @@
    "https://data.queridodiario.ok.org.br/3506508/2026-12-18/8828aa202036924a1b4881fc74477b5778bbed1a.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3507605/2026-12-09/dba41b93e2973d21e900f7a70754479c5c851b7a.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3507753/2026-12-14/45a647734643e73fc0e795599a958a030331b738.txt": "2026-12-14",
+   "https://data.queridodiario.ok.org.br/3509502/2026-12-21/d5f3512b7a81c0d5b68735c6085c33d461adc400.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3511102/2026-12-16/cf4a002496e039cfe15d2e68b9fcb2e3d8fae589.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/3511102/2026-12-18/8a3055fa8397fc733de147cf1ac63c2c5088ec67.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3516903/2026-12-15/fecb72b1f6c3eb8a3bf3c554423797f45037409f.txt": "2026-12-15",
    "https://data.queridodiario.ok.org.br/3520004/2026-12-10/b5373aec358b5ee6afb940b03c4296da4ba92b0c.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3521408/2026-12-08/b11659d09df6607e46ff58a4929687f56f3526c2.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/3521606/2026-12-18/f62cb44af833b3d1a540c5faeb8fdab1b9f8fa67.txt": "2026-12-18",
-   "https://data.queridodiario.ok.org.br/3522406/2026-12-07/8730c435a98e029255dc83a01307aa00ad8db269.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3522406/2026-12-16/7553087339b3c55d8c616050cb2b5e752cf3db8e.txt": "2026-12-16",
+   "https://data.queridodiario.ok.org.br/3522406/2026-12-21/3d446ec63e8143d838dd6a88bd3b912d5a92ab9f.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3522505/2026-12-09/ce02bbe7996c0a06778c9f57733034f0d3246497.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3522505/2026-12-15/d08f2288dcbe7936171fff354c2f2cb3645d2d47.txt": "2026-12-15",
    "https://data.queridodiario.ok.org.br/3522505/2026-12-18/61535c142f1230ed337f8408a0c4ea457da32115.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3522703/2026-12-16/a49d3ce8beca1a5762edacc8207425a669e7bef8.txt": "2026-12-16",
+   "https://data.queridodiario.ok.org.br/3524303/2026-12-21/55ee9ab28b6290e658a689c4f3cb11c61c49ed78.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3525300/2026-12-08/ce8db21070fbf5ba238969c18d0977c515cc46e0.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/3525300/2026-12-16/90bcc22781686680d8c693ebf06cdccb3082bf4a.txt": "2026-12-16",
+   "https://data.queridodiario.ok.org.br/3525300/2026-12-21/23b0faeca3cd8889d9ef8b590339dc6ac04fafbf.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3525607/2026-12-14/4d03fc88df81cb9d5581d1b7aa8715cc18e3d72e.txt": "2026-12-14",
-   "https://data.queridodiario.ok.org.br/3525904/2026-12-07/d6f632f80616fcf3ea97cf7bd4d1dec61fda30a9.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3525607/2026-12-21/692bc967991dd85d0d2730ad24467019ee482d84.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3525904/2026-12-09/21a04d7813de89f892397ceae9b33ce5c93b1e30.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3525904/2026-12-16/40010df2e9d9b93c9f786371c6eb9273832ec277.txt": "2026-12-16",
-   "https://data.queridodiario.ok.org.br/3526001/2026-12-07/ef3011b59f79e7a3584bd04a0f6604b74bd2cb03.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3525904/2026-12-21/70e1d1c774dfd5f840c2d7795256b39dbd8bb632.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3526001/2026-12-18/3207ad45378e5112178b632b6b178e76a8da447d.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3528007/2026-12-09/956d15bfdaf76b92544602840e5e6fab71f3d6ee.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3530201/2026-12-09/ec2eca43d80ed2bd486f54074ff0096a14a81a10.txt": "2026-12-09",
+   "https://data.queridodiario.ok.org.br/3530201/2026-12-21/b0c21ec153d493cad05056d24fc2f1d5c0cf601d.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3530706/2026-12-11/4a2672bb431d8dc1155b47c1571c10cf2fa8d9b9.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/3530706/2026-12-17/2f815c719d58ca9ec2864dd3389f385919aff173.txt": "2026-12-17",
    "https://data.queridodiario.ok.org.br/3530706/2026-12-19/e1bfca8434963b457618d061413accd745373cbf.txt": "2026-12-19",
-   "https://data.queridodiario.ok.org.br/3531308/2026-12-07/cca482716d6ffcd684cc4e2a1cabf1dfe22cb08a.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3531308/2026-12-09/0c0f3e37d8c93ae408fa565d5cc65d4f3b8a3a14.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3531704/2026-12-09/fd787ca63cb8e6c08a0ce7061021c8df9eac412d.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3531803/2026-12-19/a2a15056ae1e0624e249af0222d4014effa9b915.txt": "2026-12-19",
    "https://data.queridodiario.ok.org.br/3533304/2026-12-10/f73396344d8e926bfa067d65b6711f0ea045f91d.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3533304/2026-12-16/fd263711d47e8ecc4cba18eb18ba5bbf633d4cd6.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/3534708/2026-12-09/333379b94748961a66398e5e4641f631d6949fc7.txt": "2026-12-09",
-   "https://data.queridodiario.ok.org.br/3536505/2026-12-07/ccc6b16ba34e8eff4ca82200491ebe7c2ace07bf.txt": "2026-12-07",
-   "https://data.queridodiario.ok.org.br/3537305/2026-12-07/0607859fb9274e581be2a69248351894f7671bb7.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3534708/2026-12-21/26f8401411227d3ccc0adc7162bcace137ab0757.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3537305/2026-12-16/0e6b0ebfbadf717fc9113ac5bfdca9cc006691b2.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/3537305/2026-12-17/843d46043d439c06f4600d5908c6f07a5a63ce59.txt": "2026-12-17",
    "https://data.queridodiario.ok.org.br/3540309/2026-12-18/302a5a9a406372c9456b1ba9d450dc9b4be66bc8.txt": "2026-12-18",
-   "https://data.queridodiario.ok.org.br/3543907/2026-12-07/2a9dce2df250f61a833b80d841e0d393f99220c4.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3541059/2026-12-21/69ce8f23b26a5adc120f6f7e4613cec0f8a6d163.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3543907/2026-12-09/f79d06c812af928fa7f1fb35ccd763bb82a8ad73.txt": "2026-12-09",
+   "https://data.queridodiario.ok.org.br/3543907/2026-12-21/475fd63c2daa498a32997f0c7f0fa7bf0e8f2625.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3545209/2026-12-08/c446c85a6a8867d8fe6d3d470cb23f1783acd9bc.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/3545209/2026-12-10/fcc139aa26255e46b7ad37199fb9bad3c71b7811.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3545209/2026-12-19/9e41794c3c3f0fa48f2e2490f4946f5c91a672de.txt": "2026-12-19",
-   "https://data.queridodiario.ok.org.br/3546504/2026-12-07/953cdfc00db403f84ec0e86bc5a3bb1639e5c0d0.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3545209/2026-12-21/0dd02ba3dec5a5c9144e9e829800669342fc1ca7.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3548500/2026-12-09/a83f5dc233588d789bdc94c7d18e8a30dfe4297c.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3548500/2026-12-10/01857246661c7253909ccd49661e5859bdb5a691.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.txt": "2026-12-11",
-   "https://data.queridodiario.ok.org.br/3548708/2026-12-07/79accf4ae88f5521d306a9309581181a52be9300.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3548708/2026-12-11/5f3d8ab594096012e1323c2d4fad95cce00d18be.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/3548708/2026-12-18/81e8ad1e0e6c1489d7fa6a8cf5a188e842b32138.txt": "2026-12-18",
    "https://data.queridodiario.ok.org.br/3548708/2026-12-18/8c5cd9781fa24d1ee66044b9f8c6efddef817ba4.txt": "2026-12-18",
-   "https://data.queridodiario.ok.org.br/3550100/2026-12-07/794fb20d43086b03fef9fe6d537a3615374dc0e8.txt": "2026-12-07",
-   "https://data.queridodiario.ok.org.br/3551702/2026-12-07/e3536e78a9f4b3a10c2c3fc67419093941d05383.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3551702/2026-12-10/8837f00636b6ce087039123ba06d22400f01082f.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/3551702/2026-12-14/d972115aabb43c623067984adda9c69bfc2b3f26.txt": "2026-12-14",
    "https://data.queridodiario.ok.org.br/3551702/2026-12-18/e165b8d78686b2c17e3e9b449f42abf97134aa48.txt": "2026-12-18",
-   "https://data.queridodiario.ok.org.br/3553500/2026-12-07/623284c99b04c41cf749461fd8cbdc141d7d80ef.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/3553500/2026-12-18/3dd8318a1840bf4c61e2138534168a15f0cda665.txt": "2026-12-18",
-   "https://data.queridodiario.ok.org.br/3554102/2026-12-07/d7de7bed54cec113313ed9d19f4475618ec291e0.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3553500/2026-12-21/47c382eab8ddf2a48375608f4ffb5cc75d9c3566.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3554102/2026-12-10/568042d4377b9af409c8ce10a8113e2fbc006aa8.txt": "2026-12-10",
-   "https://data.queridodiario.ok.org.br/3554805/2026-12-07/f2ebb26bf990672054490a874a36231d4eaa2e7a.txt": "2026-12-07",
+   "https://data.queridodiario.ok.org.br/3554102/2026-12-21/7367295e53c83d565c94ec3c80edeb6a4d24f61d.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3554805/2026-12-09/99e357a6bd2d3db6da6be7296b681d5868303f54.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3554805/2026-12-18/1bd482eebc5c148e6ce07f9c8f3598a2c6e676d8.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/3555208/2026-12-21/cf96643396b0dff77ff287da29ba6ae6ee231a77.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3556206/2026-12-18/c23631834b568400d9eacc6f194a1666f78122b4.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/3556206/2026-12-21/cc501d3a5938fc2c14e8f7c2d5974b24af44c3ca.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/3556305/2026-12-09/85e9b563eafc1881e73a7de145e14fcd92e89fa8.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/3556305/2026-12-18/528bf12935458ff39671f5daed50b171c3d705f3.txt": "2026-12-18",
+   "https://data.queridodiario.ok.org.br/3556305/2026-12-21/dd35e4bbc3463b045630c264add3bd249ca3341f.txt": "2026-12-21",
+   "https://data.queridodiario.ok.org.br/3557105/2026-12-21/2359fc33832d4e132f8151284bdbcdd23baa9b5c.txt": "2026-12-21",
    "https://data.queridodiario.ok.org.br/4101507/2026-12-10/3cd744700c864184a20b4ef5627661c7ea5f8cc4.txt": "2026-12-10",
    "https://data.queridodiario.ok.org.br/4104303/2026-12-08/7c8c174df6627aa2a06985ff861f0f7c470f51cb.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/4104659/2026-12-10/a8a837df5fbae13a152a9d94345acd1a2bb910f9.txt": "2026-12-10",
-   "https://data.queridodiario.ok.org.br/4104907/2026-12-06/3d0d90cbcd271ba4c3bedc9c60169b70011cdba3.txt": "2026-12-06",
    "https://data.queridodiario.ok.org.br/4106902/2026-12-08/c49df0f6d55f94d8c0c2165a8e83cb3458ca3eb2.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/4110508/2026-12-16/04347def693968a76ac358235affca77b99520a5.txt": "2026-12-16",
    "https://data.queridodiario.ok.org.br/4113700/2026-12-08/55c63a08c54fe212c30747e2b4ceb4ea5794f19d.txt": "2026-12-08",
@@ -214,14 +230,13 @@
    "https://data.queridodiario.ok.org.br/5003256/2026-12-08/b3d14350e43e08762ce156ece39321eba9d57af2.txt": "2026-12-08",
    "https://data.queridodiario.ok.org.br/5005400/2026-12-11/2df974dc1cd7cf3983e80052153c36a4f7c6ca2b.txt": "2026-12-11",
    "https://data.queridodiario.ok.org.br/5007208/2026-12-17/35e1347febd65d8ae9a6535bde54f1bd998a5d3b.txt": "2026-12-17",
-   "https://data.queridodiario.ok.org.br/5107602/2026-12-07/478ed78cbc062dc2a597c1f1a33978ed66e4705c.txt": "2026-12-07",
    "https://data.queridodiario.ok.org.br/5201405/2026-12-09/98d61998f216ccbd41cdfcde90c475585d9748fc.txt": "2026-12-09",
    "https://data.queridodiario.ok.org.br/5208707/2026-12-15/54e5eb29dfae3639735aaccd1567813a2709d994.txt": "2026-12-15"
   },
-  "total_links": 181
+  "total_links": 66
  },
  "radar-clube-emma": {
-  "total_links": 239
+  "total_links": 240
  },
  "vigia-claro-patrocinios": {
   "hash": "2301626b0d731960aac07dcf1dce2504c346c899756d723170c2e3e0b8d86060",
@@ -256,7 +271,7 @@
    "Planos de internet móvel",
    "Perguntas Frequentes"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-funarte-editais": {
   "hash": "8caa5145ec09bf30366f8543cb96e5f4e3c6a68280fd193def7196f16786ac82",
@@ -340,7 +355,7 @@
    "As datas podem ser alteradas conforme avaliação do Instituto Cultural Vale a qualquer tempo, caso seja necessário.",
    "Carregar mais perguntas frequentes"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-petrobras-cultural": {
   "hash": "1e68569d67d4774e465a5dc718d38656b1241f6aa416bd404c8cffef137eb302",
@@ -496,7 +511,7 @@
    "As propostas foram verificadas quanto ao alinhamento ao posicionamento de marca e às diretrizes do patrocínio cultural da Petrobras, entre outros critérios prev",
    "Pontuações Adicionais"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-renner-patrocinios": {
   "hash": "7a3da2c1a6f8271d9605dfb70f9978f724a597fd0894afcbcfaed7981bff160e",
@@ -588,7 +603,7 @@
    "Tenho dúvidas se o meu projeto se enquadra no que as Lojas Renner S.A. buscam em cultura. Como posso saber?",
    "Acesse a nossa Política de Patrocínios Incentivados Lojas Renner S.A. que lá você encontrará todas as informações."
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-riofilme-chamadas": {
   "hash": "a12faa9260c2a9ecab4ffe8dd6d1f32d83e62bb20c90d0410b4c2d99ca5fa8d2",
@@ -623,7 +638,7 @@
    "Prefeitura do Rio de Janeiro",
    "Acessar site ›"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-rj-incentivo-cultura": {
   "hash": "ce9089a34c2e7867a303ece91a466794f49450d56d3b8c3b51df430d9182a731",
@@ -742,7 +757,7 @@
    "8 - Como a empresa aporta recursos para patrocínio de projetos culturais?",
    "O aporte é composto do valor destinado para o projeto (LEI ESTADUAL Nº 8.266/2018) mais 1/5 para o Fundo Estadual de Cultura – FEC (LEI ESTADUAL Nº 7.035/2015)."
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-sesc-pr-editais": {
   "hash": "e764c759944dc5779cfb1715cb25ab15d540a60b03a8102c9ca2678a41a11645",
@@ -783,7 +798,7 @@
    "Investimento de R$ 36 milhões",
    "O Edital e as Convocatórias Estratégicas (O Corpo Negro-Indígena, Baixada em Foco, Nova Música Convida e Palavra Líquida) contam com um investimento total de at"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-sesi-sp-editais": {
   "hash": "2cd5472a9dce781bba18c1646923b3ac5eaf94e8551bfec4db2c3b25d4382776",
@@ -828,7 +843,7 @@
    "Centro Cultural Fiesp",
    "Confira outras atrações na página de eventos"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  },
  "vigia-spcine-fomento": {
   "hash": "3c421f0171f08d9642744a2a6aeaac26e4ab9548d073b69ea908554c3b938663",
@@ -849,6 +864,6 @@
    "Iniciativa contínua de fomento que estrutura a cultura em todo o país. Na capital paulista, viabiliza editais estratégicos geridos pela Spcine em parceria com a",
    "CONFIRA OS EDITAIS"
   ],
-  "verificado_em": "2026-12-20"
+  "verificado_em": "2026-12-22"
  }
 }
