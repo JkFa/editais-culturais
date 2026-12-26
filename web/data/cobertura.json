@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-24T15:24:50.778973+00:00",
- "data": "2026-12-24",
- "nota": 4.01,
+ "gerado_em": "2026-12-26T14:39:42.118907+00:00",
+ "data": "2026-12-26",
+ "nota": 3.89,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.2407,
-   "pontos": 0.481,
-   "atual": 6.5,
+   "fracao": 0.2037,
+   "pontos": 0.407,
+   "atual": 5.5,
    "total": 27,
-   "texto": "6.5 de 27 UFs"
+   "texto": "5.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -31,14 +31,14 @@
    "nome": "Municípios com mais de 100 mil habitantes monitorados",
    "peso": 1.5,
    "meta": "80% ou mais",
-   "fracao": 0.4663,
-   "pontos": 0.699,
-   "atual": 119.0,
+   "fracao": 0.4604,
+   "pontos": 0.691,
+   "atual": 117.5,
    "total": 319,
-   "pct": 0.373,
+   "pct": 0.3683,
    "via_cultbr": 158,
-   "via_diarios": 46,
-   "texto": "119 de 319 municípios (37.3%); 158 só pelo CultBR e 46 só pelo diário oficial, a meio ponto"
+   "via_diarios": 47,
+   "texto": "117.5 de 319 municípios (36.8%); 158 só pelo CultBR e 47 só pelo diário oficial, a meio ponto"
   },
   {
    "id": "recall",
@@ -58,35 +58,35 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.4396,
-   "pontos": 0.44,
+   "fracao": 0.4313,
+   "pontos": 0.431,
    "atual": 16,
-   "total": 52,
-   "pct": 0.3077,
-   "texto": "16 de 52 (31%)"
+   "total": 53,
+   "pct": 0.3019,
+   "texto": "16 de 53 (30%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7644,
-   "pontos": 0.382,
-   "prazo": 52,
+   "fracao": 0.7594,
+   "pontos": 0.38,
+   "prazo": 53,
    "proponentes": 22,
-   "total": 52,
-   "texto": "prazo 52/52 (100%); proponentes 22/52 (42%)"
+   "total": 53,
+   "texto": "prazo 53/53 (100%); proponentes 22/53 (42%)"
   },
   {
    "id": "frescor",
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.9813,
-   "pontos": 0.491,
-   "atual": 55,
+   "fracao": 0.9277,
+   "pontos": 0.464,
+   "atual": 52,
    "total": 59,
-   "texto": "55 de 59 fontes ativas"
+   "texto": "52 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -118,9 +118,7 @@
    "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
-   "fontes": [
-    "mapas:arapiraca-al"
-   ]
+   "fontes": []
   },
   {
    "uf": "AP",
@@ -153,7 +151,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 10,
+   "abertos": 11,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -282,7 +280,6 @@
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
-    "mapas:paulista-pe",
     "mapas:pe",
     "mapas:petrolina-pe"
    ]
@@ -362,7 +359,7 @@
    "uf": "SP",
    "nome": "São Paulo",
    "capital": "São Paulo",
-   "abertos": 6,
+   "abertos": 7,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -376,11 +373,10 @@
    "nome": "Sergipe",
    "capital": "Aracaju",
    "abertos": 7,
-   "fonte_estadual": 1.0,
+   "fonte_estadual": 0.0,
    "capital_coberta": 1.0,
    "fontes": [
-    "mapas:aracaju",
-    "mapas:se"
+    "mapas:aracaju"
    ]
   },
   {
@@ -393,8 +389,8 @@
    "fontes": []
   }
  ],
- "editais_abertos": 52,
- "editais_sem_uf": 9,
+ "editais_abertos": 53,
+ "editais_sem_uf": 8,
  "historico": [
   {
    "data": "2026-11-08",
@@ -491,6 +487,10 @@
   {
    "data": "2026-12-24",
    "nota": 4.01
+  },
+  {
+   "data": "2026-12-26",
+   "nota": 3.89
   }
  ],
  "dias_seguidos_9": 0
