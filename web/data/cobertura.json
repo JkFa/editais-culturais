@@ -1,19 +1,19 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-26T14:39:42.118907+00:00",
- "data": "2026-12-26",
- "nota": 3.89,
+ "gerado_em": "2026-12-29T16:12:43.801832+00:00",
+ "data": "2026-12-29",
+ "nota": 3.95,
  "metricas": [
   {
    "id": "ufs",
    "nome": "UFs com fonte estadual oficial saudável",
    "peso": 2.0,
    "meta": "27 de 27",
-   "fracao": 0.2037,
-   "pontos": 0.407,
-   "atual": 5.5,
+   "fracao": 0.2407,
+   "pontos": 0.481,
+   "atual": 6.5,
    "total": 27,
-   "texto": "5.5 de 27 UFs"
+   "texto": "6.5 de 27 UFs"
   },
   {
    "id": "capitais",
@@ -58,35 +58,35 @@
    "nome": "Editais abertos com valor e evidência",
    "peso": 1.0,
    "meta": "70% ou mais",
-   "fracao": 0.4313,
-   "pontos": 0.431,
-   "atual": 16,
-   "total": 53,
-   "pct": 0.3019,
-   "texto": "16 de 53 (30%)"
+   "fracao": 0.4121,
+   "pontos": 0.412,
+   "atual": 15,
+   "total": 52,
+   "pct": 0.2885,
+   "texto": "15 de 52 (29%)"
   },
   {
    "id": "prazo_proponentes",
    "nome": "Prazo (95%) e tipo de proponente (80%) com evidência",
    "peso": 0.5,
    "meta": "95% e 80%",
-   "fracao": 0.7594,
-   "pontos": 0.38,
-   "prazo": 53,
-   "proponentes": 22,
-   "total": 53,
-   "texto": "prazo 53/53 (100%); proponentes 22/53 (42%)"
+   "fracao": 0.7524,
+   "pontos": 0.376,
+   "prazo": 52,
+   "proponentes": 21,
+   "total": 52,
+   "texto": "prazo 52/52 (100%); proponentes 21/52 (40%)"
   },
   {
    "id": "frescor",
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.9277,
-   "pontos": 0.464,
-   "atual": 52,
+   "fracao": 0.9456,
+   "pontos": 0.473,
+   "atual": 53,
    "total": 59,
-   "texto": "52 de 59 fontes ativas"
+   "texto": "53 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -320,7 +320,7 @@
    "uf": "RS",
    "nome": "Rio Grande do Sul",
    "capital": "Porto Alegre",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -373,10 +373,11 @@
    "nome": "Sergipe",
    "capital": "Aracaju",
    "abertos": 7,
-   "fonte_estadual": 0.0,
+   "fonte_estadual": 1.0,
    "capital_coberta": 1.0,
    "fontes": [
-    "mapas:aracaju"
+    "mapas:aracaju",
+    "mapas:se"
    ]
   },
   {
@@ -389,7 +390,7 @@
    "fontes": []
   }
  ],
- "editais_abertos": 53,
+ "editais_abertos": 52,
  "editais_sem_uf": 8,
  "historico": [
   {
@@ -491,6 +492,10 @@
   {
    "data": "2026-12-26",
    "nota": 3.89
+  },
+  {
+   "data": "2026-12-29",
+   "nota": 3.95
   }
  ],
  "dias_seguidos_9": 0
