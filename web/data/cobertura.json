@@ -1,8 +1,8 @@
 {
  "versao": 1,
- "gerado_em": "2026-12-29T16:12:43.801832+00:00",
- "data": "2026-12-29",
- "nota": 3.95,
+ "gerado_em": "2026-12-30T15:45:31.056401+00:00",
+ "data": "2026-12-30",
+ "nota": 3.88,
  "metricas": [
   {
    "id": "ufs",
@@ -20,25 +20,25 @@
    "nome": "Capitais com fonte municipal ativa",
    "peso": 1.0,
    "meta": "27 de 27",
-   "fracao": 0.5185,
-   "pontos": 0.519,
-   "atual": 14.0,
+   "fracao": 0.5,
+   "pontos": 0.5,
+   "atual": 13.5,
    "total": 27,
-   "texto": "14 de 27 capitais"
+   "texto": "13.5 de 27 capitais"
   },
   {
    "id": "municipios",
    "nome": "Municípios com mais de 100 mil habitantes monitorados",
    "peso": 1.5,
    "meta": "80% ou mais",
-   "fracao": 0.4604,
-   "pontos": 0.691,
-   "atual": 117.5,
+   "fracao": 0.4565,
+   "pontos": 0.685,
+   "atual": 116.5,
    "total": 319,
-   "pct": 0.3683,
-   "via_cultbr": 158,
+   "pct": 0.3652,
+   "via_cultbr": 162,
    "via_diarios": 47,
-   "texto": "117.5 de 319 municípios (36.8%); 158 só pelo CultBR e 47 só pelo diário oficial, a meio ponto"
+   "texto": "116.5 de 319 municípios (36.5%); 162 só pelo CultBR e 47 só pelo diário oficial, a meio ponto"
   },
   {
    "id": "recall",
@@ -82,11 +82,11 @@
    "nome": "Fontes ativas com coleta ok nas últimas 26 h",
    "peso": 0.5,
    "meta": "95% ou mais",
-   "fracao": 0.9456,
-   "pontos": 0.473,
-   "atual": 53,
+   "fracao": 0.8564,
+   "pontos": 0.428,
+   "atual": 48,
    "total": 59,
-   "texto": "53 de 59 fontes ativas"
+   "texto": "48 de 59 fontes ativas"
   },
   {
    "id": "higiene",
@@ -151,7 +151,7 @@
    "uf": "CE",
    "nome": "Ceará",
    "capital": "Fortaleza",
-   "abertos": 11,
+   "abertos": 12,
    "fonte_estadual": 1.0,
    "capital_coberta": 0.5,
    "fontes": [
@@ -297,11 +297,10 @@
    "uf": "RJ",
    "nome": "Rio de Janeiro",
    "capital": "Rio de Janeiro",
-   "abertos": 1,
+   "abertos": 0,
    "fonte_estadual": 0.5,
    "capital_coberta": 0.5,
    "fontes": [
-    "vigia-riofilme-chamadas",
     "vigia-rj-incentivo-cultura"
    ]
   },
@@ -311,10 +310,8 @@
    "capital": "Natal",
    "abertos": 0,
    "fonte_estadual": 0.0,
-   "capital_coberta": 1.0,
-   "fontes": [
-    "mapas:natal"
-   ]
+   "capital_coberta": 0.5,
+   "fontes": []
   },
   {
    "uf": "RS",
@@ -363,9 +360,7 @@
    "fonte_estadual": 0.0,
    "capital_coberta": 0.5,
    "fontes": [
-    "mapas:maua-sp",
-    "mapas:ribeiraopires-sp",
-    "vigia-spcine-fomento"
+    "mapas:ribeiraopires-sp"
    ]
   },
   {
@@ -496,6 +491,10 @@
   {
    "data": "2026-12-29",
    "nota": 3.95
+  },
+  {
+   "data": "2026-12-30",
+   "nota": 3.88
   }
  ],
  "dias_seguidos_9": 0
