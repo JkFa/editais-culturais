@@ -1,7 +1,7 @@
 {
-"atualizado_em": "2026-12-23T18:58:26+00:00",
+"atualizado_em": "2026-12-30T19:19:52+00:00",
 "fonte": "https://back.portal.cultbr.cultura.gov.br/v1/public/par/editais",
-"total_registros": 4092,
+"total_registros": 4534,
 "entes": [
 {
 "tipo": "estado",
@@ -39,7 +39,7 @@
 "tipo": "estado",
 "uf": "BA",
 "municipio": null,
-"editais": 36,
+"editais": 34,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -119,8 +119,8 @@
 "tipo": "estado",
 "uf": "PE",
 "municipio": null,
-"editais": 20,
-"abertos": 8,
+"editais": 25,
+"abertos": 13,
 "ano_par": 2025
 },
 {
@@ -248,7 +248,7 @@
 "uf": "AL",
 "municipio": "BELO MONTE",
 "editais": 3,
-"abertos": 1,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -327,7 +327,7 @@
 "tipo": "municipio",
 "uf": "AL",
 "municipio": "PALMEIRA DOS ÍNDIOS",
-"editais": 2,
+"editais": 5,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -518,6 +518,14 @@
 {
 "tipo": "municipio",
 "uf": "AM",
+"municipio": "SANTO ANTÔNIO DO IÇÁ",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "AM",
 "municipio": "SÃO GABRIEL DA CACHOEIRA",
 "editais": 2,
 "abertos": 0,
@@ -541,6 +549,14 @@
 },
 {
 "tipo": "municipio",
+"uf": "AM",
+"municipio": "TEFÉ",
+"editais": 11,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
 "uf": "AP",
 "municipio": "MACAPÁ",
 "editais": 8,
@@ -560,7 +576,7 @@
 "uf": "AP",
 "municipio": "SANTANA",
 "editais": 6,
-"abertos": 1,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -591,7 +607,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "ANGUERA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -614,9 +630,17 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "ARATUÍPE",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "BANZAÊ",
 "editais": 4,
-"abertos": 4,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -663,8 +687,8 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "BOA VISTA DO TUPIM",
-"editais": 1,
-"abertos": 1,
+"editais": 3,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -734,9 +758,33 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "CAIRU",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "CAMACAN",
 "editais": 3,
 "abertos": 2,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "CAMAMU",
+"editais": 5,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "CAMPO FORMOSO",
+"editais": 3,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -775,8 +823,8 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "CARDEAL DA SILVA",
-"editais": 2,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2026
 },
 {
@@ -799,8 +847,8 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "CATURAMA",
-"editais": 4,
-"abertos": 0,
+"editais": 5,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -887,7 +935,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "CÍCERO DANTAS",
-"editais": 5,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -895,7 +943,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "DIAS D'ÁVILA",
-"editais": 9,
+"editais": 14,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -910,8 +958,24 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "FLORESTA AZUL",
+"editais": 4,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "FORMOSA DO RIO PRETO",
 "editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "GOVERNADOR MANGABEIRA",
+"editais": 9,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -942,6 +1006,22 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "IBIRAPITANGA",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "IBIRATAIA",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "ICHU",
 "editais": 3,
 "abertos": 0,
@@ -959,7 +1039,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "IGRAPIÚNA",
-"editais": 1,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1022,6 +1102,14 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "ITAGIBÁ",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "ITAGIMIRIM",
 "editais": 1,
 "abertos": 0,
@@ -1063,7 +1151,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "ITUBERÁ",
-"editais": 5,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1078,8 +1166,24 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "JAGUARIPE",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "JEQUIÉ",
+"editais": 6,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "JUAZEIRO",
-"editais": 1,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1088,6 +1192,14 @@
 "uf": "BA",
 "municipio": "JUSSARI",
 "editais": 6,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "LAFAIETE COUTINHO",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1198,6 +1310,30 @@
 {
 "tipo": "municipio",
 "uf": "BA",
+"municipio": "NAZARÉ",
+"editais": 4,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "NILO PEÇANHA",
+"editais": 4,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "NOVA CANAÃ",
+"editais": 2,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
 "municipio": "NOVA SOURE",
 "editais": 3,
 "abertos": 0,
@@ -1271,15 +1407,15 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "RIBEIRA DO AMPARO",
-"editais": 1,
-"abertos": 0,
+"editais": 5,
+"abertos": 1,
 "ano_par": 2025
 },
 {
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "RIO DO ANTÔNIO",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1295,7 +1431,7 @@
 "tipo": "municipio",
 "uf": "BA",
 "municipio": "SANTO AMARO",
-"editais": 3,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1320,6 +1456,38 @@
 "uf": "BA",
 "municipio": "SERRA PRETA",
 "editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "SÃO DOMINGOS",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "SÃO MIGUEL DAS MATAS",
+"editais": 5,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "TAPEROÁ",
+"editais": 2,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "BA",
+"municipio": "TERRA NOVA",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1366,8 +1534,16 @@
 {
 "tipo": "municipio",
 "uf": "CE",
+"municipio": "AIUABA",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "CE",
 "municipio": "AQUIRAZ",
-"editais": 3,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1383,8 +1559,8 @@
 "tipo": "municipio",
 "uf": "CE",
 "municipio": "ARARENDÁ",
-"editais": 2,
-"abertos": 0,
+"editais": 3,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -1406,6 +1582,14 @@
 {
 "tipo": "municipio",
 "uf": "CE",
+"municipio": "CAMPOS SALES",
+"editais": 3,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "CE",
 "municipio": "CARIRIAÇU",
 "editais": 1,
 "abertos": 0,
@@ -1416,6 +1600,14 @@
 "uf": "CE",
 "municipio": "CASCAVEL",
 "editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "CE",
+"municipio": "CAUCAIA",
+"editais": 8,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1439,7 +1631,7 @@
 "tipo": "municipio",
 "uf": "CE",
 "municipio": "FARIAS BRITO",
-"editais": 2,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -1575,8 +1767,8 @@
 "tipo": "municipio",
 "uf": "CE",
 "municipio": "PENTECOSTE",
-"editais": 2,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -1934,6 +2126,14 @@
 {
 "tipo": "municipio",
 "uf": "GO",
+"municipio": "ACREÚNA",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "GO",
 "municipio": "ARAGARÇAS",
 "editais": 1,
 "abertos": 0,
@@ -1959,6 +2159,14 @@
 "tipo": "municipio",
 "uf": "GO",
 "municipio": "CALDAZINHA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "GO",
+"municipio": "CAMPESTRE DE GOIÁS",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -2047,7 +2255,15 @@
 "tipo": "municipio",
 "uf": "GO",
 "municipio": "MONTE ALEGRE DE GOIÁS",
-"editais": 2,
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "GO",
+"municipio": "NOVA VENEZA",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -2150,6 +2366,14 @@
 {
 "tipo": "municipio",
 "uf": "MA",
+"municipio": "ALTAMIRA DO MARANHÃO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MA",
 "municipio": "ALTO ALEGRE DO MARANHÃO",
 "editais": 1,
 "abertos": 0,
@@ -2167,6 +2391,14 @@
 "tipo": "municipio",
 "uf": "MA",
 "municipio": "AÇAILÂNDIA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MA",
+"municipio": "BACURITUBA",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -2240,7 +2472,7 @@
 "uf": "MA",
 "municipio": "GUIMARÃES",
 "editais": 4,
-"abertos": 2,
+"abertos": 3,
 "ano_par": 2025
 },
 {
@@ -2327,7 +2559,7 @@
 "tipo": "municipio",
 "uf": "MA",
 "municipio": "RIACHÃO",
-"editais": 3,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -2574,6 +2806,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "BOTUMIRIM",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "BRASÍLIA DE MINAS",
 "editais": 2,
 "abertos": 0,
@@ -2647,7 +2887,15 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "CAMPINA VERDE",
-"editais": 2,
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
+"municipio": "CAMPO BELO",
+"editais": 5,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -2870,6 +3118,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "CORINTO",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "CRISTIANO OTONI",
 "editais": 1,
 "abertos": 0,
@@ -2911,8 +3167,8 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "CÓRREGO FUNDO",
-"editais": 2,
-"abertos": 1,
+"editais": 5,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -2990,6 +3246,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "ENGENHEIRO NAVARRO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "ENTRE RIOS DE MINAS",
 "editais": 3,
 "abertos": 3,
@@ -3039,6 +3303,22 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "FELÍCIO DOS SANTOS",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
+"municipio": "FERVEDOURO",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
+"municipio": "FLORESTAL",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -3142,6 +3422,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "INHAPIM",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "IPATINGA",
 "editais": 7,
 "abertos": 0,
@@ -3200,6 +3488,14 @@
 "uf": "MG",
 "municipio": "ITUMIRIM",
 "editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
+"municipio": "JACUTINGA",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -3390,6 +3686,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "MINDURI",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "MONTE BELO",
 "editais": 1,
 "abertos": 0,
@@ -3535,7 +3839,7 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "PATOS DE MINAS",
-"editais": 7,
+"editais": 8,
 "abertos": 7,
 "ano_par": 2025
 },
@@ -3607,6 +3911,14 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "PIRAPETINGA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
+"municipio": "PITANGUI",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -3694,6 +4006,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "PRESIDENTE JUSCELINO",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "PRESIDENTE OLEGÁRIO",
 "editais": 1,
 "abertos": 0,
@@ -3728,7 +4048,7 @@
 "uf": "MG",
 "municipio": "RIO PARDO DE MINAS",
 "editais": 6,
-"abertos": 6,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -3864,7 +4184,7 @@
 "uf": "MG",
 "municipio": "SETE LAGOAS",
 "editais": 10,
-"abertos": 2,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -3990,6 +4310,14 @@
 {
 "tipo": "municipio",
 "uf": "MG",
+"municipio": "SÃO SEBASTIÃO DO MARANHÃO",
+"editais": 5,
+"abertos": 4,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MG",
 "municipio": "SÃO SEBASTIÃO DO PARAÍSO",
 "editais": 3,
 "abertos": 0,
@@ -4055,8 +4383,8 @@
 "tipo": "municipio",
 "uf": "MG",
 "municipio": "URUCÂNIA",
-"editais": 2,
-"abertos": 1,
+"editais": 3,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -4166,6 +4494,14 @@
 {
 "tipo": "municipio",
 "uf": "MS",
+"municipio": "PONTA PORÃ",
+"editais": 5,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MS",
 "municipio": "RIO VERDE DE MATO GROSSO",
 "editais": 3,
 "abertos": 0,
@@ -4198,6 +4534,14 @@
 {
 "tipo": "municipio",
 "uf": "MT",
+"municipio": "BOA ESPERANÇA DO NORTE",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MT",
 "municipio": "CAMPOS DE JÚLIO",
 "editais": 1,
 "abertos": 0,
@@ -4223,7 +4567,7 @@
 "tipo": "municipio",
 "uf": "MT",
 "municipio": "COCALINHO",
-"editais": 2,
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4239,7 +4583,7 @@
 "tipo": "municipio",
 "uf": "MT",
 "municipio": "COMODORO",
-"editais": 1,
+"editais": 5,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4374,6 +4718,14 @@
 {
 "tipo": "municipio",
 "uf": "MT",
+"municipio": "PONTAL DO ARAGUAIA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MT",
 "municipio": "PONTES E LACERDA",
 "editais": 1,
 "abertos": 0,
@@ -4407,6 +4759,14 @@
 "tipo": "municipio",
 "uf": "MT",
 "municipio": "RIBEIRÃOZINHO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "MT",
+"municipio": "ROSÁRIO OESTE",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -4501,6 +4861,22 @@
 },
 {
 "tipo": "municipio",
+"uf": "MT",
+"municipio": "ÁGUA BOA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PA",
+"municipio": "ACARÁ",
+"editais": 5,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
 "uf": "PA",
 "municipio": "ALENQUER",
 "editais": 3,
@@ -4567,7 +4943,7 @@
 "tipo": "municipio",
 "uf": "PA",
 "municipio": "COLARES",
-"editais": 3,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4600,6 +4976,14 @@
 "uf": "PA",
 "municipio": "GURUPÁ",
 "editais": 14,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PA",
+"municipio": "JACAREACANGA",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4646,8 +5030,16 @@
 {
 "tipo": "municipio",
 "uf": "PA",
+"municipio": "ORIXIMINÁ",
+"editais": 11,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PA",
 "municipio": "PARAGOMINAS",
-"editais": 3,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4671,7 +5063,7 @@
 "tipo": "municipio",
 "uf": "PA",
 "municipio": "SANTA ISABEL DO PARÁ",
-"editais": 4,
+"editais": 5,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4718,8 +5110,16 @@
 {
 "tipo": "municipio",
 "uf": "PA",
+"municipio": "TERRA SANTA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PA",
 "municipio": "TUCUMÃ",
-"editais": 8,
+"editais": 9,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -4918,6 +5318,14 @@
 {
 "tipo": "municipio",
 "uf": "PB",
+"municipio": "CONDADO",
+"editais": 3,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PB",
 "municipio": "COXIXOLA",
 "editais": 2,
 "abertos": 0,
@@ -4976,6 +5384,14 @@
 "uf": "PB",
 "municipio": "ITABAIANA",
 "editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PB",
+"municipio": "ITAPORANGA",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5150,6 +5566,14 @@
 {
 "tipo": "municipio",
 "uf": "PB",
+"municipio": "PITIMBU",
+"editais": 4,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PB",
 "municipio": "POCINHOS",
 "editais": 2,
 "abertos": 1,
@@ -5167,8 +5591,8 @@
 "tipo": "municipio",
 "uf": "PB",
 "municipio": "PUXINANÃ",
-"editais": 1,
-"abertos": 0,
+"editais": 2,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -5290,6 +5714,14 @@
 "editais": 2,
 "abertos": 0,
 "ano_par": 2026
+},
+{
+"tipo": "municipio",
+"uf": "PB",
+"municipio": "SÃO JOSÉ DE CAIANA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
 },
 {
 "tipo": "municipio",
@@ -5422,9 +5854,17 @@
 {
 "tipo": "municipio",
 "uf": "PE",
+"municipio": "CALÇADO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PE",
 "municipio": "CANHOTINHO",
-"editais": 2,
-"abertos": 2,
+"editais": 1,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -5440,6 +5880,14 @@
 "uf": "PE",
 "municipio": "CORRENTES",
 "editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PE",
+"municipio": "ESCADA",
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5481,6 +5929,14 @@
 "municipio": "IGUARACI",
 "editais": 2,
 "abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PE",
+"municipio": "ILHA DE ITAMARACÁ",
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -5535,7 +5991,7 @@
 "tipo": "municipio",
 "uf": "PE",
 "municipio": "LAGOA DO OURO",
-"editais": 3,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5567,7 +6023,7 @@
 "tipo": "municipio",
 "uf": "PE",
 "municipio": "PETROLÂNDIA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5592,6 +6048,14 @@
 "uf": "PE",
 "municipio": "QUIXABA",
 "editais": 6,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PE",
+"municipio": "SALOÁ",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5702,6 +6166,14 @@
 {
 "tipo": "municipio",
 "uf": "PI",
+"municipio": "DIRCEU ARCOVERDE",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PI",
 "municipio": "FRANCINÓPOLIS",
 "editais": 3,
 "abertos": 0,
@@ -5750,6 +6222,14 @@
 {
 "tipo": "municipio",
 "uf": "PI",
+"municipio": "SÃO LOURENÇO DO PIAUÍ",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PI",
 "municipio": "TERESINA",
 "editais": 3,
 "abertos": 0,
@@ -5767,7 +6247,7 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "ARARUNA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5776,6 +6256,14 @@
 "uf": "PR",
 "municipio": "ARAUCÁRIA",
 "editais": 5,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
+"municipio": "ASTORGA",
+"editais": 11,
 "abertos": 1,
 "ano_par": 2025
 },
@@ -5791,8 +6279,8 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "BARBOSA FERRAZ",
-"editais": 2,
-"abertos": 0,
+"editais": 8,
+"abertos": 6,
 "ano_par": 2025
 },
 {
@@ -5815,7 +6303,7 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "CAMBÉ",
-"editais": 1,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -5878,8 +6366,16 @@
 {
 "tipo": "municipio",
 "uf": "PR",
+"municipio": "DOUTOR CAMARGO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
 "municipio": "FOZ DO IGUAÇU",
-"editais": 2,
+"editais": 3,
 "abertos": 1,
 "ano_par": 2025
 },
@@ -5998,6 +6494,14 @@
 {
 "tipo": "municipio",
 "uf": "PR",
+"municipio": "NOVA FÁTIMA",
+"editais": 5,
+"abertos": 4,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
 "municipio": "NOVA SANTA BÁRBARA",
 "editais": 4,
 "abertos": 0,
@@ -6055,6 +6559,14 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "PITANGUEIRAS",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
+"municipio": "PLANALTO",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -6087,6 +6599,14 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "RANCHO ALEGRE D'OESTE",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
+"municipio": "RESERVA",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -6127,7 +6647,7 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "ROLÂNDIA",
-"editais": 4,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6135,6 +6655,14 @@
 "tipo": "municipio",
 "uf": "PR",
 "municipio": "RONCADOR",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
+"municipio": "RONDON",
 "editais": 2,
 "abertos": 0,
 "ano_par": 2025
@@ -6198,6 +6726,14 @@
 {
 "tipo": "municipio",
 "uf": "PR",
+"municipio": "SÃO PEDRO DO IVAÍ",
+"editais": 4,
+"abertos": 2,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "PR",
 "municipio": "TOLEDO",
 "editais": 11,
 "abertos": 0,
@@ -6255,9 +6791,9 @@
 "tipo": "municipio",
 "uf": "RJ",
 "municipio": "CACHOEIRAS DE MACACU",
-"editais": 1,
+"editais": 3,
 "abertos": 0,
-"ano_par": 2025
+"ano_par": 2028
 },
 {
 "tipo": "municipio",
@@ -6286,9 +6822,17 @@
 {
 "tipo": "municipio",
 "uf": "RJ",
-"municipio": "ITAGUAÍ",
-"editais": 1,
+"municipio": "ITABORAÍ",
+"editais": 3,
 "abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RJ",
+"municipio": "ITAGUAÍ",
+"editais": 4,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -6336,7 +6880,7 @@
 "uf": "RJ",
 "municipio": "MARICÁ",
 "editais": 2,
-"abertos": 2,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -6369,6 +6913,14 @@
 "municipio": "PARACAMBI",
 "editais": 3,
 "abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RJ",
+"municipio": "PARATY",
+"editais": 1,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -6511,8 +7063,8 @@
 "tipo": "municipio",
 "uf": "RN",
 "municipio": "AREIA BRANCA",
-"editais": 2,
-"abertos": 2,
+"editais": 3,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -6537,6 +7089,14 @@
 "municipio": "FELIPE GUERRA",
 "editais": 1,
 "abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
+"municipio": "FRANCISCO DANTAS",
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -6606,6 +7166,38 @@
 {
 "tipo": "municipio",
 "uf": "RN",
+"municipio": "OLHO-D'ÁGUA DO BORGES",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
+"municipio": "PARANÁ",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
+"municipio": "RAFAEL FERNANDES",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
+"municipio": "RIACHO DE SANTANA",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
 "municipio": "RODOLFO FERNANDES",
 "editais": 1,
 "abertos": 0,
@@ -6622,8 +7214,16 @@
 {
 "tipo": "municipio",
 "uf": "RN",
+"municipio": "SEVERIANO MELO",
+"editais": 2,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
 "municipio": "SÃO FRANCISCO DO OESTE",
-"editais": 3,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6655,15 +7255,15 @@
 "tipo": "municipio",
 "uf": "RN",
 "municipio": "TABOLEIRO GRANDE",
-"editais": 1,
-"abertos": 0,
+"editais": 4,
+"abertos": 2,
 "ano_par": 2025
 },
 {
 "tipo": "municipio",
 "uf": "RN",
 "municipio": "TENENTE ANANIAS",
-"editais": 2,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6679,8 +7279,8 @@
 "tipo": "municipio",
 "uf": "RN",
 "municipio": "UPANEMA",
-"editais": 2,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -6704,6 +7304,14 @@
 "uf": "RN",
 "municipio": "VIÇOSA",
 "editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RN",
+"municipio": "ÁGUA NOVA",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6814,7 +7422,23 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "ARAMBARÉ",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "ARROIO DO MEIO",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "ARROIO GRANDE",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -6846,9 +7470,17 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "BARRA DO GUARITA",
+"editais": 1,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "BARÃO DO TRIUNFO",
 "editais": 5,
-"abertos": 4,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -6903,7 +7535,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "BUTIÁ",
-"editais": 1,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6919,7 +7551,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "CAMAQUÃ",
-"editais": 4,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6935,7 +7567,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "CAMPO BOM",
-"editais": 4,
+"editais": 8,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6943,7 +7575,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "CANDELÁRIA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -6960,6 +7592,14 @@
 "uf": "RS",
 "municipio": "CANOAS",
 "editais": 4,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "CAPIVARI DO SUL",
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7000,7 +7640,7 @@
 "uf": "RS",
 "municipio": "CERRO GRANDE DO SUL",
 "editais": 1,
-"abertos": 1,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -7047,8 +7687,8 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "CRISTAL",
-"editais": 1,
-"abertos": 0,
+"editais": 2,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -7071,7 +7711,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "DOIS IRMÃOS",
-"editais": 8,
+"editais": 11,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7128,6 +7768,14 @@
 "uf": "RS",
 "municipio": "ERECHIM",
 "editais": 4,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "ERVAL GRANDE",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7192,7 +7840,7 @@
 "uf": "RS",
 "municipio": "FORTALEZA DOS VALOS",
 "editais": 5,
-"abertos": 2,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -7200,6 +7848,14 @@
 "uf": "RS",
 "municipio": "FREDERICO WESTPHALEN",
 "editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "GETÚLIO VARGAS",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7216,6 +7872,14 @@
 "uf": "RS",
 "municipio": "GRAMADO XAVIER",
 "editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "HARMONIA",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7319,6 +7983,14 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "JÚLIO DE CASTILHOS",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "LAGOA BONITA DO SUL",
 "editais": 1,
 "abertos": 0,
 "ano_par": 2025
@@ -7391,7 +8063,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "MONTENEGRO",
-"editais": 5,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7407,7 +8079,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "MOSTARDAS",
-"editais": 2,
+"editais": 9,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7431,7 +8103,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "NOVA CANDELÁRIA",
-"editais": 2,
+"editais": 4,
 "abertos": 0,
 "ano_par": 2026
 },
@@ -7462,6 +8134,14 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "NOVO CABRAIS",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "NOVO HAMBURGO",
 "editais": 13,
 "abertos": 0,
@@ -7487,8 +8167,8 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "NÃO-ME-TOQUE",
-"editais": 1,
-"abertos": 0,
+"editais": 8,
+"abertos": 6,
 "ano_par": 2025
 },
 {
@@ -7511,7 +8191,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "PALMITINHO",
-"editais": 4,
+"editais": 5,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7529,6 +8209,22 @@
 "municipio": "PARAÍSO DO SUL",
 "editais": 2,
 "abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "PASSA SETE",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "PASSO FUNDO",
+"editais": 3,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -7574,6 +8270,14 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "PINHEIRO MACHADO",
+"editais": 2,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "PIRAPÓ",
 "editais": 1,
 "abertos": 0,
@@ -7598,6 +8302,14 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "PORTO ALEGRE",
+"editais": 6,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "PORTO XAVIER",
 "editais": 2,
 "abertos": 0,
@@ -7615,8 +8327,8 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "PRESIDENTE LUCENA",
-"editais": 1,
-"abertos": 1,
+"editais": 3,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -7639,7 +8351,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "ROLANTE",
-"editais": 2,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7663,8 +8375,8 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "SALDANHA MARINHO",
-"editais": 1,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -7719,7 +8431,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "SANTO ÂNGELO",
-"editais": 5,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -7738,6 +8450,14 @@
 "editais": 3,
 "abertos": 0,
 "ano_par": 2026
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "SERTÃO SANTANA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
 },
 {
 "tipo": "municipio",
@@ -7790,6 +8510,14 @@
 {
 "tipo": "municipio",
 "uf": "RS",
+"municipio": "SÃO JOSÉ DO NORTE",
+"editais": 6,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
 "municipio": "SÃO LEOPOLDO",
 "editais": 1,
 "abertos": 0,
@@ -7807,9 +8535,17 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "SÃO MARTINHO DA SERRA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
-"ano_par": 2026
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "SÃO SEBASTIÃO DO CAÍ",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
 },
 {
 "tipo": "municipio",
@@ -7839,7 +8575,7 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "TAQUARUÇU DO SUL",
-"editais": 3,
+"editais": 2,
 "abertos": 1,
 "ano_par": 2025
 },
@@ -7935,9 +8671,25 @@
 "tipo": "municipio",
 "uf": "RS",
 "municipio": "VERANÓPOLIS",
-"editais": 2,
+"editais": 5,
 "abertos": 2,
 "ano_par": 2026
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "VICENTE DUTRA",
+"editais": 1,
+"abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "RS",
+"municipio": "VISTA ALEGRE",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
 },
 {
 "tipo": "municipio",
@@ -8175,8 +8927,8 @@
 "tipo": "municipio",
 "uf": "SC",
 "municipio": "CUNHATAÍ",
-"editais": 6,
-"abertos": 4,
+"editais": 7,
+"abertos": 5,
 "ano_par": 2025
 },
 {
@@ -8207,8 +8959,8 @@
 "tipo": "municipio",
 "uf": "SC",
 "municipio": "FLORIANÓPOLIS",
-"editais": 3,
-"abertos": 1,
+"editais": 4,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -8328,6 +9080,14 @@
 "uf": "SC",
 "municipio": "IRANI",
 "editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SC",
+"municipio": "ITAIÓPOLIS",
+"editais": 1,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -8582,6 +9342,14 @@
 {
 "tipo": "municipio",
 "uf": "SC",
+"municipio": "RIO DAS ANTAS",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SC",
 "municipio": "RIO DO SUL",
 "editais": 3,
 "abertos": 1,
@@ -8663,7 +9431,7 @@
 "tipo": "municipio",
 "uf": "SC",
 "municipio": "SEARA",
-"editais": 7,
+"editais": 10,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -8697,6 +9465,14 @@
 "municipio": "SÃO BENTO DO SUL",
 "editais": 4,
 "abertos": 1,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SC",
+"municipio": "SÃO BONIFÁCIO",
+"editais": 5,
+"abertos": 5,
 "ano_par": 2025
 },
 {
@@ -8886,6 +9662,14 @@
 {
 "tipo": "municipio",
 "uf": "SE",
+"municipio": "ARACAJU",
+"editais": 8,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SE",
 "municipio": "ARAUÁ",
 "editais": 3,
 "abertos": 0,
@@ -8903,7 +9687,7 @@
 "tipo": "municipio",
 "uf": "SE",
 "municipio": "CAMPO DO BRITO",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -8926,6 +9710,14 @@
 {
 "tipo": "municipio",
 "uf": "SE",
+"municipio": "MALHADA DOS BOIS",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SE",
 "municipio": "RIACHÃO DO DANTAS",
 "editais": 1,
 "abertos": 0,
@@ -8943,8 +9735,8 @@
 "tipo": "municipio",
 "uf": "SE",
 "municipio": "SIMÃO DIAS",
-"editais": 2,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -8952,6 +9744,14 @@
 "uf": "SP",
 "municipio": "ADAMANTINA",
 "editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
+"municipio": "ALTINÓPOLIS",
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9104,7 +9904,15 @@
 "uf": "SP",
 "municipio": "BARUERI",
 "editais": 4,
-"abertos": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
+"municipio": "BASTOS",
+"editais": 1,
+"abertos": 0,
 "ano_par": 2025
 },
 {
@@ -9136,16 +9944,16 @@
 "uf": "SP",
 "municipio": "BIRITIBA-MIRIM",
 "editais": 2,
-"abertos": 2,
+"abertos": 0,
 "ano_par": 2025
 },
 {
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "BOCAINA",
-"editais": 1,
+"editais": 3,
 "abertos": 0,
-"ano_par": 2025
+"ano_par": 2026
 },
 {
 "tipo": "municipio",
@@ -9207,7 +10015,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "CAJAMAR",
-"editais": 2,
+"editais": 6,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9278,6 +10086,14 @@
 {
 "tipo": "municipio",
 "uf": "SP",
+"municipio": "CONCHAL",
+"editais": 4,
+"abertos": 2,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
 "municipio": "CORDEIRÓPOLIS",
 "editais": 1,
 "abertos": 0,
@@ -9295,7 +10111,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "CRUZEIRO",
-"editais": 6,
+"editais": 8,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9366,6 +10182,14 @@
 {
 "tipo": "municipio",
 "uf": "SP",
+"municipio": "FLÓRIDA PAULISTA",
+"editais": 1,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
 "municipio": "FRANCISCO MORATO",
 "editais": 2,
 "abertos": 0,
@@ -9423,8 +10247,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "GÁLIA",
-"editais": 1,
-"abertos": 0,
+"editais": 2,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -9446,6 +10270,14 @@
 {
 "tipo": "municipio",
 "uf": "SP",
+"municipio": "IBITINGA",
+"editais": 3,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
 "municipio": "IBIÚNA",
 "editais": 11,
 "abertos": 0,
@@ -9455,7 +10287,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "IGARAPAVA",
-"editais": 2,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9543,8 +10375,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "ITANHAÉM",
-"editais": 7,
-"abertos": 6,
+"editais": 8,
+"abertos": 8,
 "ano_par": 2025
 },
 {
@@ -9567,7 +10399,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "ITARARÉ",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9663,8 +10495,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "JUNDIAÍ",
-"editais": 6,
-"abertos": 0,
+"editais": 8,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -9687,8 +10519,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "LENÇÓIS PAULISTA",
-"editais": 2,
-"abertos": 0,
+"editais": 4,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -9783,7 +10615,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "MIRANDÓPOLIS",
-"editais": 2,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9823,7 +10655,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "MOJI MIRIM",
-"editais": 7,
+"editais": 9,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -9855,6 +10687,14 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "NOVA CAMPINA",
+"editais": 2,
+"abertos": 0,
+"ano_par": 2025
+},
+{
+"tipo": "municipio",
+"uf": "SP",
+"municipio": "NOVA ODESSA",
 "editais": 2,
 "abertos": 0,
 "ano_par": 2025
@@ -10007,8 +10847,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "REGINÓPOLIS",
-"editais": 1,
-"abertos": 0,
+"editais": 3,
+"abertos": 1,
 "ano_par": 2025
 },
 {
@@ -10159,7 +10999,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "SERRANA",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -10183,8 +11023,8 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "SEVERÍNIA",
-"editais": 1,
-"abertos": 1,
+"editais": 8,
+"abertos": 6,
 "ano_par": 2025
 },
 {
@@ -10431,7 +11271,7 @@
 "tipo": "municipio",
 "uf": "SP",
 "municipio": "ÁLVARES MACHADO",
-"editais": 1,
+"editais": 2,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -10463,8 +11303,8 @@
 "tipo": "municipio",
 "uf": "TO",
 "municipio": "CHAPADA DA NATIVIDADE",
-"editais": 2,
-"abertos": 0,
+"editais": 4,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -10495,8 +11335,8 @@
 "tipo": "municipio",
 "uf": "TO",
 "municipio": "DUERÉ",
-"editais": 3,
-"abertos": 1,
+"editais": 4,
+"abertos": 2,
 "ano_par": 2025
 },
 {
@@ -10543,7 +11383,7 @@
 "tipo": "municipio",
 "uf": "TO",
 "municipio": "NATIVIDADE",
-"editais": 2,
+"editais": 3,
 "abertos": 0,
 "ano_par": 2025
 },
@@ -10578,6 +11418,14 @@
 "editais": 4,
 "abertos": 0,
 "ano_par": 2026
+},
+{
+"tipo": "municipio",
+"uf": "TO",
+"municipio": "PEIXE",
+"editais": 1,
+"abertos": 1,
+"ano_par": 2025
 },
 {
 "tipo": "municipio",
