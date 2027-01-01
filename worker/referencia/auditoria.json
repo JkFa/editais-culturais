@@ -1,134 +1,38 @@
 {
- "data": "2026-12-02",
- "amostra": 15,
+ "data": "2027-01-01",
+ "amostra": 3,
  "encontrados": 0,
  "recall": 0.0,
  "descartados_por_prazo": 2,
  "faltantes": [
   {
-   "titulo": "Edital nº 27/2026 - Chamamento Público para premiação de",
-   "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.pdf",
-   "orgao": "Município de Jundiaí",
+   "titulo": "CHAMAMENTO PÚBLICO 045/2026",
+   "url": "https://data.queridodiario.ok.org.br/3507605/2026-12-23/ad61b683d1796148017f45d0047723cfada81a71.pdf",
+   "orgao": "Município de Bragança Paulista",
    "uf": "SP",
-   "prazo": "2026-12-02",
+   "prazo": "2027-01-10",
    "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
   },
   {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº. 002/2026",
-   "url": "https://data.queridodiario.ok.org.br/2704302/2026-12-02/a3beb78788e3be42c747e80c1812ff059499c62a.pdf",
-   "orgao": "Município de Maceió",
-   "uf": "AL",
-   "prazo": "2026-12-03",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 03/2026",
-   "url": "https://www.jaboticabal.sp.gov.br/diario-oficial/374771/",
-   "orgao": "Município de Jaboticabal",
-   "uf": "SP",
-   "prazo": "2026-12-03",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 04/2026",
-   "url": "https://www.jaboticabal.sp.gov.br/diario-oficial/374771/",
-   "orgao": "Município de Jaboticabal",
-   "uf": "SP",
-   "prazo": "2026-12-03",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 05/2026",
-   "url": "https://www.jaboticabal.sp.gov.br/diario-oficial/374771/",
-   "orgao": "Município de Jaboticabal",
-   "uf": "SP",
-   "prazo": "2026-12-03",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "CHAMAMENTO PÚBLICO Nº 001/2026",
-   "url": "https://data.queridodiario.ok.org.br/3522802/2026-12-01/6f858fcf7e8aed5d6d282529f658d43f3131c0da.pdf",
-   "orgao": "Município de Itaporanga",
-   "uf": "SP",
-   "prazo": "2026-12-06",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "CHAMAMENTO PÚBLICO Nº 002/2026",
-   "url": "https://data.queridodiario.ok.org.br/3522802/2026-12-01/6f858fcf7e8aed5d6d282529f658d43f3131c0da.pdf",
-   "orgao": "Município de Itaporanga",
-   "uf": "SP",
-   "prazo": "2026-12-07",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 03/2026 - IV CONCURSO MUNICIPAL DE PRESÉPIOS",
-   "url": "https://data.queridodiario.ok.org.br/2921708/2026-12-01/a1058ffe0c8152385351bb88878f0ef4f8bcae0d.pdf",
-   "orgao": "Município de Morro do Chapéu",
+   "titulo": "EDITAL DE CHAMAMENTO PÚBLICONº 02/2026- SELEÇÃODE PROJETOS PARA FIRMAR TERMODE EXE-",
+   "url": "https://data.queridodiario.ok.org.br/2904506/2026-12-29/9ecbb50bcc43564d364bb68699cd0eb4083189c5.pdf",
+   "orgao": "Município de Brotas de Macaúbas",
    "uf": "BA",
-   "prazo": "2026-12-09",
+   "prazo": "2027-01-11",
    "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
   },
   {
-   "titulo": "Edital nº 14/2026, será adotado o calendário a seguir, conforme programação",
-   "url": "https://data.queridodiario.ok.org.br/3534401/2026-12-01/78044fc1e67305276bc99a8c227ad1c5a85a78bc.pdf",
-   "orgao": "Município de Osasco",
+   "titulo": "EDITAL DE CHAMAMENTO Nº 015/2026 – SECULT",
+   "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-30/219ce4795eb1f5ed6d5dae99b6a48554ac841a2f.pdf",
+   "orgao": "Município de Santos",
    "uf": "SP",
-   "prazo": "2026-12-11",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "Edital de Chamamento Público de nº 003/2026 - EDITAL PARA FOMENTO À EXECUÇÃO DE AÇÕES CULTURAIS (APOIO",
-   "url": "https://www.taiobeiras.mg.gov.br/diario-oficial/905/",
-   "orgao": "Município de Taiobeiras",
-   "uf": "MG",
-   "prazo": "2026-12-14",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 004/2026",
-   "url": "https://www.taiobeiras.mg.gov.br/diario-oficial/905/",
-   "orgao": "Município de Taiobeiras",
-   "uf": "MG",
-   "prazo": "2026-12-14",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL CHAMAMENTO PÚBLICO Nº 03/2026",
-   "url": "https://data.queridodiario.ok.org.br/4113700/2026-11-24/cb885c7a8316f60c21a4bc92426dfae4bc33869e.pdf",
-   "orgao": "Município de Londrina",
-   "uf": "PR",
-   "prazo": "2026-12-31",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "Edital de Chamamento Público nº 02/2026/FMC/PNAB/SECULT, que tem por objeto a",
-   "url": "https://secult.votorantim.sp.gov.br/-",
-   "orgao": "Município de Votorantim",
-   "uf": "SP",
-   "prazo": "2027-01-12",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "CHAMAMENTO PÚBLICO Nº 04/2026/FMC/SECULT",
-   "url": "https://www.secult.votorantim.sp.gov.br/-fundo-municipal-",
-   "orgao": "Município de Votorantim",
-   "uf": "SP",
-   "prazo": "2027-01-12",
-   "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
-  },
-  {
-   "titulo": "EDITAL DE CHAMAMENTO PÚBLICO Nº 03/2026/FMC/SECULT",
-   "url": "https://www.secult.votorantim.sp.gov.br/-fundo-municipal-",
-   "orgao": "Município de Votorantim",
-   "uf": "SP",
-   "prazo": "2027-01-12",
+   "prazo": "2027-04-05",
    "causa": "edital do diário oficial que o portal ainda não publica: está na fila de candidatos, sem link oficial legível ou sem passar nas regras"
   }
  ],
  "metodologia": "Duas origens, ambas com prazo e trecho literal: (1) itens manuais, levantados nos sites oficiais; (2) itens dos diários oficiais municipais lidos pelo Querido Diário com termos DIFERENTES dos da coleta, refeitos a cada auditoria. Universo medido: diários oficiais dos municípios cobertos pelo Querido Diário (cerca de 510 municípios). Prosas não é fonte. Itens com prazo vencido saem da conta.",
  "universo": "diários oficiais dos municípios cobertos pelo Querido Diário (cerca de 510 municípios)",
  "origens": {
-  "querido-diario": 15
+  "querido-diario": 3
  }
 }
